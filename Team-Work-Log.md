@@ -17,3 +17,7 @@
 * Finished the Android version of the workflow (required a lot of debugging)
 * Created some new issues
 (2 - 3 hours)
+### Feb 25
+* Set up branch protection
+* Worked on report
+(1 hour)
