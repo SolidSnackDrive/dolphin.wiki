@@ -36,4 +36,5 @@ Here we can see the Android build testing against Java versions 11 and 16. The L
 
 Once all checks pass and one approving review is received, the branch can successfully be merged and the pull request can be closed. Optionally, the android apk can be downloaded as a build artifact.
 
-![Screenshot from 2022-02-25 22-53-20](https://user-images.githubusercontent.com/11999254/155833452-8be928d9-9a10-4863-af49-a328b535c52f.png)
+![Screenshot from 2022-02-25 23-03-34](https://user-images.githubusercontent.com/11999254/155833632-5d061589-d5a9-4c1d-9ba7-fe61c6a6e8ea.png)
+
