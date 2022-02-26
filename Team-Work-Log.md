@@ -31,7 +31,9 @@
 * Created new issues
 * Created a new workflow
 * Assigned myself to issue, closed them after completion
-(3 - 4 hours)
+* Worked on Report
+
+(5 - 6 hours)
 
 ## Kester Yang - V00866313
 ### Feb 15
