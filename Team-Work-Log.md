@@ -33,3 +33,14 @@
 * Assigned myself to issue, closed them after completion
 (3 - 4 hours)
 
+## Kester Yang - V00866313
+### Feb 15
+* Looking for potential project to work on from GitHub (1 hour)
+### Feb 23 - 25
+* Reviewing lab 2 content (3 hour)
+### Feb 25
+* Worked on build matrix
+* Worked on build artifact upload, which was later resolved by Graham. 
+* Worked on the auto approval workflow
+* Worked on the report
+(3 hours)
