@@ -22,7 +22,6 @@ To merge in their changes, they first need to open a pull request.
 
 But they cannot merge and close the pull request just yet, even if there are no conflicts. They are also required to pass all the checks from our build workflows. In addition, at least one other member from the team needs to review and approve this pull request. Only then will the pull request be approved.
 
-Note that the "github-actions" bot automatically added the "approved" label upon receiving one approval from "sispuella". 
 
 ![Screenshot from 2022-02-25 22-37-18](https://user-images.githubusercontent.com/11999254/155833045-d18044d5-f81d-4844-a79b-05917bb45135.png)
 
@@ -34,6 +33,8 @@ Here we can see the Android build testing against Java versions 11 and 16. The L
 
 
 Once all checks pass and one approving review is received, the branch can successfully be merged and the pull request can be closed. Optionally, the android apk can be downloaded as a build artifact.
+
+Note that the "github-actions" bot automatically added the "approved" label upon receiving one approval from "sispuella". 
 
 ![Screenshot from 2022-02-25 23-03-34](https://user-images.githubusercontent.com/11999254/155833632-5d061589-d5a9-4c1d-9ba7-fe61c6a6e8ea.png)
 
