@@ -33,7 +33,7 @@
 * Assigned myself to issue, closed them after completion
 * Worked on Report
 
-(5 - 6 hours)
+(4 - 5 hours)
 
 ## Kester Yang - V00866313
 ### Feb 15
