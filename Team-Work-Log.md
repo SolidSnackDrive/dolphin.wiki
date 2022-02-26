@@ -20,7 +20,8 @@
 ### Feb 25
 * Set up branch protection
 * Worked on report
-(1 hour)
+* Updated android workflow to include artifact
+(3 hour)
 
 ## Mustafa Wasif - V00890184
 ### Feb 15 - 17
