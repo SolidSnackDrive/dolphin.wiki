@@ -21,3 +21,15 @@
 * Set up branch protection
 * Worked on report
 (1 hour)
+
+## Mustafa Wasif - V00890184
+### Feb 15 - 17
+* Exploring projects for GitHub (1 hour)
+### Feb 18
+* Emailed Professor and Tutorial Assistant for assistance with finding project
+### Feb 25
+* Created new issues
+* Created a new workflow
+* Assigned myself to issue, closed them after completion
+(3 - 4 hours)
+
