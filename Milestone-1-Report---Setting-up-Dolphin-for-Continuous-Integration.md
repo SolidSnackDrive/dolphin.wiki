@@ -15,23 +15,24 @@ The build was based on the Gradle build action template. The build instructions 
 
 
 
-**Matrix Build**: **Testing against multiple targets**
+# Sample Scenario
 
-We have configured a build matrix which allows us to test across multiple versions of Ubuntu and JDK versions.
-Latest Ubuntu and ubuntu-18.04 distributions of operating systems were tested along with JDK versions 11 and 16.
+Someone on the team has made some changes to the code base, which they would like reflected on the master branch.
 
-CI workflow at work:
+To merge in their changes, they first need to open a pull request.
 
-![image](https://user-images.githubusercontent.com/57378302/155831978-1383d8c6-8a73-4a3d-9886-0ca916a50cd5.png)
+![Screenshot from 2022-02-25 22-35-41](https://user-images.githubusercontent.com/11999254/155832999-2a65b98f-d1b4-46c3-b8aa-0c8926b4478b.png)
+
+But they cannot merge and close the pull request just yet, even if there are no conflicts. They are also required to pass all the checks from our build workflows. In addition, at least one other member from the team needs to review and approve this pull request. Only then will the pull request be approved.
+
+![Screenshot from 2022-02-25 22-37-18](https://user-images.githubusercontent.com/11999254/155833045-d18044d5-f81d-4844-a79b-05917bb45135.png)
+
+Here we can see the Android build testing against Java versions 11 and 16. The Linux build tests against Ubuntu latest, as well as the previous iteration.
+
+![Screenshot from 2022-02-25 22-51-20](https://user-images.githubusercontent.com/11999254/155833199-b52330a0-8928-40a9-8108-1ee373c1d493.png)
+
+![Screenshot from 2022-02-25 22-50-24](https://user-images.githubusercontent.com/11999254/155833223-f79e6034-fdd7-44ba-b8fa-1b79205d1a9d.png)
 
 
 
-Successful builds of JDK versions 11 and 16:
-
-![image](https://user-images.githubusercontent.com/57378302/155831002-0cea8e33-6bc2-471f-8fbb-3998fce45bb5.png)
-
-
-
-Successful Builds of ubuntu-latest and ubuntu- 18.04:
-
-![image](https://user-images.githubusercontent.com/57378302/155830900-0a7174e4-c912-4875-a5e3-463806dfb503.png)
+Once all checks pass and one approving review is received, the branch can successfully be merged and the pull request can be closed. Optionally, the android apk can be downloaded as a build artifact.
