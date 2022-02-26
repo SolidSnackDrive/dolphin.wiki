@@ -1,8 +1,18 @@
-Thankfully, the build scripts provided in the repository made the transition to CI fairly smooth, though there were some difficulties.
+The Dolphin Project repository contained build scripts for various environments. The CI build was configured for the Linux and the Android versions of the application. Also, a build matrix which allowed tests across multiple versions of Ubuntu and JDK versions was configured. The latest Ubuntu (20.04) and Ubuntu 18.04 distributions of operating systems were tested along with JDK versions 11 and 16. 
 
-Getting the Linux version of the application to build was challenging at first due to a large list of dependencies that needed to be resolved. These additional packages were not automatically verified and installed by the CMake build script. Thankfully, the full list of package names required for the project are listed on a Dolphin Wiki page. By manually instructing the GitHub runner VM's package manager to install the full list of packages, the project then compiles successfully. Because it also takes so long to build with the limited resources of the GitHub runner, we also forced CMake to use both available cores instead of just one. Unfortunately, I could not figure out how to force this same optimization for the Android build.
+Build for Linux:
+The build was based on the CMake script which was contained in the Dolphin Project repository. However, the CMake build script was not able to resolve the required packages, therefore, an installation script had to be added in the workflow. Thankfully, the Dolphin project Wiki page contained a full list of the packages that were required by the application. The workflow was then configured to run the "apt-get update && apt install" command on the list of the required packages, and the project compiled successfully as a result. (See /.github/workflows/cmake.yml line 30 - 31)
 
-The Android build was a bit difficult as well. The instructions for building this version listed in the main repo's README are more vague and assume the use of a GUI application called Android Studio. At it's core though, this build depends on gradle, which handles the Java components as well as invoking CMake. The existing gradle build action proved to be a good starting point, as did the relevant documentation. Some setup was required to get the GitHub provided gradle action to cooperate, since Dolphin's gradle build is stored in a non-standard directory and does not use the default build action. After testing the Android build on a local machine using Android Studio, the necessary steps to configure gradle became more clear, and the GitHub action was modified accordingly.  
+Test for Linux:
+The test was based on the CMake script which was contained in the Dolphin Project repository. 
+
+Additionally, by adding an environment variable in the workflow, both of the available cores of the GitHub runner VM were forced to run, and thus improving the GitHub runner performance. 
+
+![image](https://user-images.githubusercontent.com/31869286/155831686-de219c5c-7e06-4aab-95e0-8955d6b8cc36.png)
+
+Build for Android:
+The build was based on the Gradle build action template. The build instructions contained in the Dolphin project repository assumed the use of a GUI application called Android Studio, which was undesirable. By diving into the main repository's README, the build was found to be essentially based on Gradle, which handled the Java components as well as invoking CMake. The existing Gradle build action tempate was decided to be a starting point. Since the Dolphin project's Gradle build was stored in a non-standard directory and did not use the defualt build actions, some configurations were required. After testing the Android build on a local machine using Android Studio, the necessary steps to configure Gradle became clearer. The JDK setup and build directory creation were then configured accordingly in the workflow. (See /.github/workflows/gradle.yml line 26 - 39)
+
 
 
 **Matrix Build**: **Testing against multiple targets**
