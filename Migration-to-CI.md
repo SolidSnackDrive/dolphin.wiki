@@ -10,7 +10,13 @@ The Android build was a bit difficult as well. The instructions for building thi
 We have configured a build matrix which allows us to test across multiple versions of Ubuntu and JDK versions.
 Latest Ubuntu and ubuntu-18.04 distributions of operating systems were tested along with JDK versions 11 and 16.
 
-Below is a snap of successful builds of JDK versions 11 and 16:
+CI workflow at work:
+
+![image](https://user-images.githubusercontent.com/57378302/155831978-1383d8c6-8a73-4a3d-9886-0ca916a50cd5.png)
+
+
+
+Successful builds of JDK versions 11 and 16:
 
 ![image](https://user-images.githubusercontent.com/57378302/155831002-0cea8e33-6bc2-471f-8fbb-3998fce45bb5.png)
 
